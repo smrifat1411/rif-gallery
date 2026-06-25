@@ -1,10 +1,10 @@
 {
-  "name": "rifat-gallery",
+  "name": "rif-gallery",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "author": "Rifat Hossain (https://github.com/smrifat1411)",
-  "homepage": "https://github.com/smrifat1411",
+  "packageManager": "pnpm@10.18.2",
+  "homepage": "https://smrifat1411.github.io/rif-gallery/",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

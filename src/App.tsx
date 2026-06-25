@@ -1,4 +1,4 @@
-import RifatGallery from "@/components/ui/rifat-gallery";
+import RifGallery from "@/components/ui/rif-gallery";
 
 export default function App() {
   return (
@@ -6,7 +6,7 @@ export default function App() {
       {/* The component fills its parent, so it needs an explicit height.
           Hover the cards to flip them; hover the area and scroll to morph. */}
       <div className="relative h-[800px] w-full max-w-6xl overflow-hidden rounded-2xl border border-neutral-200 shadow-sm">
-        <RifatGallery />
+        <RifGallery />
       </div>
     </main>
   );

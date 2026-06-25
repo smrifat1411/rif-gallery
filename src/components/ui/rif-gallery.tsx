@@ -1,12 +1,10 @@
 "use client";
 
 /**
- * Scroll-morph hero.
+ * Rif Gallery.
  * The deck animates scatter -> line -> circle on load, then morphs from a
  * full circle into a bottom arc as you scroll. Scroll past the morph to shuffle
  * the arc; move the mouse for a little parallax.
- *
- * Rifat Hossain — https://github.com/smrifat1411
  */
 
 import { useEffect, useRef, useState } from "react";
@@ -112,7 +110,7 @@ const TOTAL_IMAGES = IMAGE_URLS.length;
 
 const lerp = (start: number, end: number, t: number) => start * (1 - t) + end * t;
 
-export default function RifatGallery() {
+export default function RifGallery() {
     const [phase, setPhase] = useState<AnimationPhase>("scatter");
     const [containerSize, setContainerSize] = useState({ width: 0, height: 0 });
     const containerRef = useRef<HTMLDivElement>(null);

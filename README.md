@@ -1,22 +1,20 @@
-# Rifat Gallery
+# Rif Gallery
 
 A Vite + React + TypeScript + Tailwind project: images scatter → form a circle
 → morph into a scroll-driven arc. Built with Framer Motion.
 
-By **Rifat Hossain** — [github.com/smrifat1411](https://github.com/smrifat1411)
+**[Live demo →](https://smrifat1411.github.io/rif-gallery/)** · by **Rif**
 
-![Rifat Gallery preview](preview.png)
+![Rif Gallery preview](preview.png)
 
 ## Run it
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 Then open the URL it prints (default: <http://localhost:5173>).
-
-> Note: the dev script is `npm run dev` (not `npm dev`).
 
 ## How to interact
 
@@ -28,13 +26,13 @@ Then open the URL it prints (default: <http://localhost:5173>).
 
 ## Where things live
 
-- `src/components/ui/rifat-gallery.tsx` — the component
+- `src/components/ui/rif-gallery.tsx` — the component
 - `src/App.tsx` — renders it inside a fixed-height wrapper
 - `src/index.css` — Tailwind directives
 
 ## Use your own images
 
-Open `rifat-gallery.tsx` and edit the `IMAGE_URLS` array near the top.
+Open `rif-gallery.tsx` and edit the `IMAGE_URLS` array near the top.
 
 ## Notes
 
